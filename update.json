@@ -7,8 +7,8 @@
   "requires_php": "8.2",
   "url": "https://github.com/Yomal-Dulanjana/yoma-plugin-releases/releases/tag/plugin-v1.0.1",
   "download_url": "https://github.com/Yomal-Dulanjana/yoma-plugin-releases/releases/download/plugin-v1.0.1/yoma-rental-core.zip",
-  "sha256": "4211779ccfb1864a2e861331b45b9415799c0db069cb97971d2f2baebe6cb6d3",
-  "last_updated": "2026-12-13T16:32:31.664Z",
+  "sha256": "5cc9fa8f93ad051b54c6cc89e06f665bd6e4d6a4ba7cc38bd8113ea7a8eb00f9",
+  "last_updated": "2026-12-13T16:39:05.365Z",
   "changelog": "<p>Developer Branding &amp; Native Update Verification (v1.0.1): Official plugin developer metadata (Yomal Dulanjana, https://yomaldulanjana.me), System &amp; Developer Information inside Admin Dashboard/Setup Wizard/Updates, and verified native WordPress GitHub Releases updater.</p>",
   "sections": {
     "description": "Yoma Car Rental 24-hour booking engine, fleet & CRM core, Elementor widgets, and React staff portal.",
